@@ -1,0 +1,7 @@
+{
+  "name": "FaceFinder Pro",
+  "description": "An intelligent face-recognition-based gallery where users can upload photos and search for themselves using a reference selfie.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
